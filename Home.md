@@ -1,1 +1,1 @@
-Welcome to the EerieLeapRT wiki!
+Welcome to the EerieLeapRT Wiki!
